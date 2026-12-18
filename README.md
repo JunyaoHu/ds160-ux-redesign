@@ -4,7 +4,7 @@
 ### 美国非移民签证电子申请系统（DS-160）现代化重构 · 课程设计作品
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0F2942?style=for-the-badge&logo=github)](https://junyaohu.github.io/ds160-ux-redesign/)
-[![Deploy Status](https://github.com/JunyaoHu/ds160-ux-redesign/actions/workflows/deploy.yml/badge.svg)](https://github.com/JunyaoHu/ds160-ux-redesign/actions/workflows/deploy.yml)
+[![Deploy Status](https://img.shields.io/github/actions/workflow/status/JunyaoHu/ds160-ux-redesign/deploy.yml?branch=main&style=for-the-badge&label=Deploy&logo=github)](https://github.com/JunyaoHu/ds160-ux-redesign/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-C5A059?style=for-the-badge)](./LICENSE)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
