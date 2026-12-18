@@ -1,10 +1,12 @@
 import type { Language } from '../types/ds160';
 import { FIELD_TRANSLATIONS_EXTRA } from './fieldTranslationsExtra';
+import { FIELD_TRANSLATIONS_DATA } from './fieldTranslationsData';
 
 type ExtraLang = Exclude<Language, 'en' | 'zh'>;
 
 export const FIELD_TRANSLATIONS: Record<string, Partial<Record<ExtraLang, string>>> = {
   ...FIELD_TRANSLATIONS_EXTRA,
+  ...FIELD_TRANSLATIONS_DATA,
   // Common / Shared
   'City': {
     'zh-TW': '城市',
