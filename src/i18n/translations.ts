@@ -525,8 +525,7 @@ export function getStepTitle(step: StepMeta, lang: Language): string {
 }
 
 export function getStepDesc(step: StepMeta, lang: Language): string {
-  if (lang === 'zh') return step.descZh;
-  return step.descEn;
+  return t(lang, step.descEn, step.descZh);
 }
 
 export function t(lang: Language, enText: string, zhText: string): string {

@@ -241,12 +241,12 @@ export function App() {
       {/* Official Top Utility Bar */}
       <div className="bg-[#0A1C2E] text-slate-300 text-[11px] sm:text-xs py-1.5 px-4 sm:px-6 border-b border-white/10 no-print">
         <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <span className="font-mono text-[10px] tracking-widest uppercase text-[#C5A059] font-semibold">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="font-mono text-[10px] tracking-widest uppercase text-[#C5A059] font-semibold whitespace-nowrap shrink-0">
               OMB 1405-0182
             </span>
-            <span className="text-white/20">|</span>
-            <span className="text-slate-300">{ui.demoBanner}</span>
+            <span className="text-white/20 shrink-0">|</span>
+            <span className="text-slate-300 truncate sm:whitespace-normal">{ui.demoBanner}</span>
           </div>
           <div className="flex items-center gap-4 text-xs">
             <button

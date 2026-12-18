@@ -54,13 +54,13 @@ export const Step12Security: React.FC<StepProps> = ({ data, update, lang }) => {
         return (
           <FormCard
             key={cat}
-            title={lang === 'zh' ? CATEGORY_LABELS[cat].zh : CATEGORY_LABELS[cat].en}
+            title={t(lang, CATEGORY_LABELS[cat].en, CATEGORY_LABELS[cat].zh)}
           >
             <div className="space-y-3">
               {items.map((q) => (
                 <YesNoToggle
                   key={q.id}
-                  question={lang === 'zh' ? q.zh : q.en}
+                  question={t(lang, q.en, q.zh)}
                   value={data.securityAnswers[q.id] || ''}
                   onChange={(val) =>
                     update('securityAnswers', { ...data.securityAnswers, [q.id]: val })
