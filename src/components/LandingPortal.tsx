@@ -229,7 +229,7 @@ export const LandingPortal: React.FC<LandingPortalProps> = ({
                   required
                   options={EMBASSY_LOCATIONS.map((loc) => ({
                     value: loc.value,
-                    label: lang === 'zh' ? loc.zh : loc.en,
+                    label: t(lang, loc.en, loc.zh),
                   }))}
                 />
 

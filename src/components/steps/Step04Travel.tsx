@@ -28,7 +28,7 @@ export const Step04Travel: React.FC<StepProps> = ({ data, update, lang }) => {
             required
             options={VISA_PURPOSES.map((p) => ({
               value: p.value,
-              label: lang === 'zh' ? p.zh : p.en,
+              label: t(lang, p.en, p.zh),
             }))}
           />
           <SelectField
@@ -38,7 +38,7 @@ export const Step04Travel: React.FC<StepProps> = ({ data, update, lang }) => {
             required
             options={selectedPurpose.subclasses.map((sc) => ({
               value: sc.value,
-              label: lang === 'zh' ? sc.zh : sc.en,
+              label: t(lang, sc.en, sc.zh),
             }))}
           />
         </div>

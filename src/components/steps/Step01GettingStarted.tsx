@@ -42,7 +42,7 @@ export const Step01GettingStarted: React.FC<StepProps> = ({ data, update, lang }
           required
           options={EMBASSY_LOCATIONS.map((loc) => ({
             value: loc.value,
-            label: lang === 'zh' ? loc.zh : loc.en,
+            label: t(lang, loc.en, loc.zh),
           }))}
         />
 
@@ -98,7 +98,7 @@ export const Step01GettingStarted: React.FC<StepProps> = ({ data, update, lang }
             required
             options={SECURITY_QUESTIONS.map((q) => ({
               value: q.value,
-              label: lang === 'zh' ? q.zh : q.en,
+              label: t(lang, q.en, q.zh),
             }))}
           />
           <TextField

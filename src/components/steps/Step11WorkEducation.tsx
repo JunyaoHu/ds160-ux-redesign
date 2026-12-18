@@ -22,7 +22,7 @@ export const Step11WorkEducation: React.FC<StepProps> = ({ data, update, lang })
             required
             options={OCCUPATION_OPTIONS.map((o) => ({
               value: o.value,
-              label: lang === 'zh' ? o.zh : o.en,
+              label: t(lang, o.en, o.zh),
             }))}
           />
           <TextField

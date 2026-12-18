@@ -26,7 +26,7 @@ export const Step13ReviewSubmit: React.FC<StepProps> = ({
   const [errorMsg, setErrorMsg] = useState('');
 
   const embassyObj = EMBASSY_LOCATIONS.find((e) => e.value === data.location);
-  const embassyLabel = embassyObj ? (lang === 'zh' ? embassyObj.zh : embassyObj.en) : data.location;
+  const embassyLabel = embassyObj ? t(lang, embassyObj.en, embassyObj.zh) : data.location;
 
   const handleSubmit = () => {
     if (!data.signPassportNumber.trim()) {
