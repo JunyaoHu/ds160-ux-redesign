@@ -11,9 +11,11 @@ export const SectionHeader: React.FC<{ step: StepMeta; lang: Language }> = ({ st
         <span className="inline-flex items-center px-2 py-0.5 rounded-sm bg-[#0F2942] text-white font-mono font-semibold tracking-wider">
           {ui.stepOf} {step.number} / 13
         </span>
-        <span className="text-slate-500 font-medium tracking-wide uppercase">
-          {step.officialEn}
-        </span>
+        {lang === 'en' && (
+          <span className="text-slate-500 font-medium tracking-wide uppercase">
+            {step.officialEn}
+          </span>
+        )}
       </div>
       <h1 className="text-2xl sm:text-[26px] font-bold tracking-tight text-slate-900">
         {getStepTitle(step, lang)}
