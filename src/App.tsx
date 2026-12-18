@@ -198,6 +198,16 @@ export function App() {
     setIsEntered(true);
   };
 
+  const handleExportDraftJson = () => {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `DS160-Draft-${data.applicationId}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
   const renderStep = () => {
     const props = { data, update, lang, onJumpToStep: goStep };
     switch (currentStep) {
@@ -256,6 +266,15 @@ export function App() {
             >
               {ui.fillDemo}
             </button>
+            {isEntered && (
+              <button
+                type="button"
+                onClick={handleExportDraftJson}
+                className="text-slate-300 hover:text-white transition-colors cursor-pointer"
+              >
+                {t(lang, 'Export JSON', '导出 JSON')}
+              </button>
+            )}
             <button
               type="button"
               onClick={handleReset}

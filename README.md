@@ -66,6 +66,12 @@ The official CEAC DS-160 portal still relies on a legacy 2000s-era ASP.NET table
 
 `English` · `中文（简体）` · `中文（繁體）` · `Español` · `Français` · `日本語` · `한국어` · `Deutsch` · `Português` · `Русский` · `العربية (RTL)`
 
+### Practical Use Case: Pre-Fill Practice & Material Preparation
+
+Beyond an academic UI/UX redesign study, you can use this tool as a **local DS-160 rehearsal & preparation workspace**:
+- **Practice Without Timeouts**: Walk through all 13 official sections in your preferred language to see every required question (telecodes, 5-year social media handles, travel history, family details) before opening the official CEAC site.
+- **Export / Import JSON Drafts**: Click **Export JSON** in the top bar at any step to save a structured `.json` copy of your prepared answers locally, and re-import it anytime from the Portal Home page.
+
 ### Quick Start (Local Development)
 
 ```bash
@@ -110,6 +116,12 @@ This repository includes a pre-configured GitHub Actions workflow at [`.github/w
 3. **官方 11 国语言完整支持**：内置简体中文、繁体中文、英语、西班牙语、法语、日语、韩语、德语、葡萄牙语、俄语、阿拉伯语（含 `dir="rtl"` 镜像排版）。
 4. **门户首页与会话状态**：还原官方首页三大入口（开始新申请 / 找回已有申请 / 导入 JSON），并支持本地草稿一键续填与「保存并退出」。
 5. **交互友好细节**：自定义可搜索下拉菜单、渐进式 Yes/No 展开、中文电报码/Book Number 语境提示、一键填入示例数据、可打印电子确认单（含二维核验码）。
+
+### 实用场景：提前演练填报与资料准备
+
+除了作为现代网页开发与设计课程的 UI/UX 重构案例外，本项目也适合作为 **DS-160 正式填报前的本地预填与演练工具**：
+- **提前熟悉全流程并备齐材料**：在无超时压力的本地环境中，用母语逐项核对 13 个官方章节所需材料（如中文电码、近 5 年社交媒体账号、出境记录、父母出生日期等）。
+- **随时导出 / 导入 JSON 草稿**：填报过程中可随时点击顶部 **「导出 JSON」** 将预填好的信息保存为结构化 `.json` 文件，方便后续在首页通过 **「导入本地 JSON 申请表」** 恢复查看，作为前往官方 CEAC 网站正式填报时的参考清单（所有数据仅存本地，不经过任何服务器）。
 
 ### 本地运行指南
 

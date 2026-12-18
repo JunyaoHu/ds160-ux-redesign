@@ -1004,6 +1004,17 @@ export const FIELD_TRANSLATIONS: Record<string, Partial<Record<ExtraLang, string
     ru: 'УЧАСТНИК ПРОГРАММЫ ОБМЕНА (J)',
     ar: 'زائر تبادل ثقافي (J)',
   },
+  'Export JSON': {
+    'zh-TW': '匯出 JSON',
+    es: 'Exportar JSON',
+    fr: 'Exporter JSON',
+    ja: 'JSONを書き出す',
+    ko: 'JSON 내보내기',
+    de: 'JSON exportieren',
+    pt: 'Exportar JSON',
+    ru: 'Экспорт JSON',
+    ar: 'تصدير JSON',
+  },
   'TEMPORARY WORKER (H)': {
     'zh-TW': '臨時工作簽證 (H 類)',
     es: 'TRABAJADOR TEMPORAL (H)',
