@@ -18,6 +18,7 @@ import {
 } from './data/sampleData';
 import {
   getStepTitle,
+  LanguageContext,
   OFFICIAL_LANGUAGES,
   STEPS_META,
   t,
@@ -244,6 +245,7 @@ export function App() {
     OFFICIAL_LANGUAGES.find((l) => l.code === lang) || OFFICIAL_LANGUAGES[0];
 
   return (
+    <LanguageContext.Provider value={lang}>
     <div
       dir={currentLangMeta.dir}
       className="min-h-screen flex flex-col bg-[#F3F5F8] text-slate-900"
@@ -351,7 +353,7 @@ export function App() {
               {langOpen && (
                 <div className="absolute end-0 mt-1.5 w-60 rounded-md border border-slate-300 bg-white shadow-lg overflow-hidden z-50 animate-fade-slide">
                   <div className="px-3 py-2 bg-slate-50 border-b border-slate-200 text-[10px] font-semibold uppercase tracking-wider text-slate-500 text-start">
-                    Official CEAC Languages (11)
+                    {t(lang, 'Official CEAC Languages (11)', '官方 CEAC 支持语言 (11)')}
                   </div>
                   <div className="max-h-72 overflow-y-auto divide-y divide-slate-100">
                     {OFFICIAL_LANGUAGES.map((item) => {
@@ -580,6 +582,7 @@ export function App() {
         lang={lang}
       />
     </div>
+    </LanguageContext.Provider>
   );
 }
 

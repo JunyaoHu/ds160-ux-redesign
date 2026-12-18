@@ -91,7 +91,7 @@ export const Step05Companions: React.FC<StepProps> = ({ data, update, lang }) =>
                 >
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-semibold text-slate-500">
-                      {t(lang, `Companion #${idx + 1}`, `同行人 #${idx + 1}`)}
+                      {t(lang, 'Companion', '同行人')} #{idx + 1}
                     </span>
                     {data.companions.length > 1 && (
                       <button

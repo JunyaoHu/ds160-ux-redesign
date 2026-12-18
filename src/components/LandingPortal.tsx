@@ -11,7 +11,7 @@ import {
   AlertCircle,
 } from 'lucide-react';
 import type { DS160Data, Language } from '../types/ds160';
-import { EMBASSY_LOCATIONS, generateApplicationId, sampleDS160Data } from '../data/sampleData';
+import { EMBASSY_LOCATIONS, sampleDS160Data } from '../data/sampleData';
 import { SelectField, TextField } from './FormControls';
 import { t } from '../i18n/translations';
 
@@ -312,7 +312,7 @@ export const LandingPortal: React.FC<LandingPortalProps> = ({
       <div className="text-center text-xs text-slate-500">
         {t(
           lang,
-          `System Ready · Sample ID: ${generateApplicationId().slice(0, 4)}XXXXXX · Paperwork Reduction Act Notice OMB No. 1405-0182`,
+          'System Ready · Paperwork Reduction Act Notice OMB No. 1405-0182',
           '系统就绪 · 遵循美国国务院 DS-160 官方填报流程规范 · OMB 控制号 1405-0182'
         )}
       </div>

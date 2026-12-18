@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { HelpCircle, ChevronDown, Check, Search } from 'lucide-react';
 import type { Language, YesNo } from '../types/ds160';
-import { getStepDesc, getStepTitle, type StepMeta, UI_TEXT } from '../i18n/translations';
+import { getStepDesc, getStepTitle, t, type StepMeta, UI_TEXT, useLanguage } from '../i18n/translations';
 
 export const SectionHeader: React.FC<{ step: StepMeta; lang: Language }> = ({ step, lang }) => {
   const ui = UI_TEXT[lang];
@@ -151,6 +151,7 @@ export const SelectField: React.FC<SelectFieldProps> = ({
   required,
   hint,
 }) => {
+  const lang = useLanguage();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const containerRef = useRef<HTMLDivElement>(null);
@@ -223,7 +224,7 @@ export const SelectField: React.FC<SelectFieldProps> = ({
           }`}
         >
           <span className={`truncate ${selectedOption ? 'text-slate-900 font-medium' : 'text-slate-400'}`}>
-            {selectedOption ? selectedOption.label : '-- Select / 请选择 --'}
+            {selectedOption ? selectedOption.label : t(lang, '-- Select --', '-- 请选择 --')}
           </span>
           <ChevronDown
             className={`w-4 h-4 text-slate-500 shrink-0 transition-transform duration-150 ${
@@ -245,16 +246,16 @@ export const SelectField: React.FC<SelectFieldProps> = ({
                   type="text"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Filter / 搜索..."
-                  className="w-full bg-transparent text-xs text-neutral-900 placeholder:text-neutral-400 outline-none"
+                  placeholder={t(lang, 'Filter options...', '搜索选项...')}
+                  className="w-full bg-transparent text-xs text-slate-900 placeholder:text-slate-400 outline-none"
                 />
               </div>
             )}
 
-            <div className="max-h-60 overflow-y-auto divide-y divide-neutral-100">
+            <div className="max-h-60 overflow-y-auto divide-y divide-slate-100">
               {filteredOptions.length === 0 ? (
-                <div className="px-3.5 py-3 text-xs text-neutral-500 text-center">
-                  No matching options / 无匹配选项
+                <div className="px-3.5 py-3 text-xs text-slate-500 text-center">
+                  {t(lang, 'No matching options', '无匹配选项')}
                 </div>
               ) : (
                 filteredOptions.map((opt) => {

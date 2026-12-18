@@ -1,5 +1,9 @@
+import { createContext, useContext } from 'react';
 import type { Language, StepId } from '../types/ds160';
 import { FIELD_TRANSLATIONS } from './fieldTranslations';
+
+export const LanguageContext = createContext<Language>('zh');
+export const useLanguage = () => useContext(LanguageContext);
 
 export interface LanguageOption {
   code: Language;
